@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="Marquee-svg" fill="currentColor" aria-hidden="true" style="height: 34px; transform: translateY(3.4px); overflow: visible;">
+        <g class="Marquee-path-group" transform="translate(0, 1.7000000000000002)">
+          <path class="Marquee-path" fill="none" stroke="transparent" stroke-width="0" d="M-550,22.508000000000003  L-550,22.508000000000003 S-183.15,22.508000000000003 0,22.508000000000003 S366.85,22.508000000000003 550,22.508000000000003 S916.85,22.508000000000003 1100,22.508000000000003 S1466.85,22.508000000000003 1650,22.508000000000003 S2016.85,22.508000000000003 2200,22.508000000000003" stroke-dasharray="716 12.2 " id="1ebfe02a997c505ee97d"></path>
+        </g>
+        <text>
+          <textPath class="Marquee-svg-text" href="#1ebfe02a997c505ee97d"><tspan class="Marquee-svg-text" x="0">　クリエイティブ制作　♡　作曲者　♡　研究者　♡　デザイナー　♡　教育者　♡　プロダクトマナジャー　♡　東京　♡</tspan><tspan class="Marquee-svg-text" x="728.2">　クリエイティブ制作　♡　作曲者　♡　研究者　♡　デザイナー　♡　教育者　♡　プロダクトマナジャー　♡　東京　♡</tspan><tspan class="Marquee-svg-text" x="1456.4">　クリエイティブ制作　♡　作曲者　♡　研究者　♡　デザイナー　♡　教育者　♡　プロダクトマナジャー　♡　東京　♡</tspan><tspan class="Marquee-svg-text" x="2184.6000000000004">　クリエイティブ制作　♡　作曲者　♡　研究者　♡　デザイナー　♡　教育者　♡　プロダクトマナジャー　♡　東京　♡</tspan><tspan class="Marquee-svg-text" x="2912.8">　クリエイティブ制作　♡　作曲者　♡　研究者　♡　デザイナー　♡　教育者　♡　プロダクトマナジャー　♡　東京　♡</tspan></textPath>
+        </text>
+        <text>
+          <textPath class="Marquee-svg-group" visibility="hidden" href="#1ebfe02a997c505ee97d">
+            
+              <tspan class="Marquee-svg-text">　クリエイティブ制作　♡　作曲者　♡　研究者　♡　デザイナー　♡　教育者　♡　プロダクトマナジャー　♡　東京　♡</tspan>
+            
+          </textPath>
+        </text>
+        <g class="Marquee-hitbox" data-hitbox="" aria-labelledby="ariaLabel1ebfe02a997c505ee97d">
+          <g class="Marquee-path-hitbox-group" transform="translate(0, -5.6270000000000024)">
+            <path class="Marquee-path-hitbox" fill="none" stroke="transparent" d="M-550,22.508000000000003  L-550,22.508000000000003 S-183.15,22.508000000000003 0,22.508000000000003 S366.85,22.508000000000003 550,22.508000000000003 S916.85,22.508000000000003 1100,22.508000000000003 S1466.85,22.508000000000003 1650,22.508000000000003 S2016.85,22.508000000000003 2200,22.508000000000003" id="1ebfe02a997c505ee97d" stroke-width="34"></path>
+            <path class="Marquee-path-hitbox-focus-outline" fill="none" stroke="transparent" stroke-width="2px" d="
+      M-550,34
+       L-550,30.6 S-183.15,30.6 0,30.6 S366.85,30.6 550,30.6 S916.85,30.6 1100,30.6 S1466.85,30.6 1650,30.6 S2016.85,30.6 2200,30.6
+      M-550,3.4000000000000004
+       L-550,3.4000000000000004 S-183.15,3.4000000000000004 0,3.4000000000000004 S366.85,3.4000000000000004 550,3.4000000000000004 S916.85,3.4000000000000004 1100,3.4000000000000004 S1466.85,3.4000000000000004 1650,3.4000000000000004 S2016.85,3.4000000000000004 2200,3.4000000000000004
+    " style="transform: translateY(3.4px);"></path>
+          </g>
+        </g>
+      </svg>
